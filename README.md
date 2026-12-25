@@ -1,6 +1,6 @@
 # NPCWire Studio: a video studio that fits on a laptop
 
-The [NPCWire](https://npcwire.com) social accounts answer the questions GTA 6 players ask, in about twenty seconds.
+The [NPCWire](https://npcwire.com) social accounts answer the questions GTA 6 players ask, in about half a minute.
 Each video, voice included, is produced **by my home server from two text files**. The voice is synthetic. All production tools are
 free; the only subscription is Claude Code. I choose the direction, approve the rules and post on TikTok and Instagram myself.
 
@@ -12,9 +12,9 @@ This repository is a **showcase**: how the whole system works, and real pieces o
 | | |
 |---|---|
 | Started | 20 November 2026 |
-| Pace | 2–3 videos a day |
-| Views | ~490,000 in 34 days, all platforms |
-| One video | ~23 s, ~1,400 frames, 60 fps |
+| Pace | 2 videos a day, 3 during the holidays |
+| Views | ~520,000 in 35 days, all platforms (25 December 2026) |
+| One video | ~30 s, 1,600–1,900 frames, 60 fps |
 | Platforms | TikTok, YouTube, Instagram, Facebook, Threads |
 | Tools | Node.js, resvg, sharp, ffmpeg, Qwen3-TTS (Kokoro as fallback), Whisper, official platform APIs |
 
@@ -119,7 +119,7 @@ No verdict before 72 hours. → [`samples/scorecard.mjs`](samples/scorecard.mjs)
 |---|---|---|
 | With voice or silent | 4,658 against 3,163 views, four videos each | Always with voice |
 | Background music on YouTube | No clear trend | No music |
-| Four posts a day | No more views per post in the feed | Back to two |
+| Four posts a day | No more views per post in the feed | Back to two (three for the holidays, when new players are expected) |
 
 Small samples: they give a direction, not a proof.
 
